@@ -4,7 +4,7 @@ Single-page static landing site that delivers the SkynetLabs "Token Survival Kit
 
 ## Status
 
-Last reviewed: October 2026 · release v2026.10
+Last reviewed: November 2026 · release v2026.11
 
 ## Contents
 
